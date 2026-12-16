@@ -1,4 +1,4 @@
-# Java Learning ☕
+# Java Learning ☕ 
 
 ## About This Repository
 This repository documents my progress in learning **Java** during my computer science classes. It covers core programming concepts and serves as a place to practice clean version control and commit history on GitHub.
